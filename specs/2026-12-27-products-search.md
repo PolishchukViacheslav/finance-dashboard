@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | Approved (2026-12-27, by the repository owner) |
+| Status | Approved (2026-12-27) in the authoring session: the request told the spec author to treat the stated decisions as approved; there is no separate owner record |
 | Owner | Repository owner |
 | Date | 2026-12-27 · updated 2026-12-27 |
 | Areas | `/products` page (route `src/routes/products.tsx`, existing) |
