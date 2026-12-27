@@ -10,7 +10,8 @@
       "source": {
         "source": "github",
         "repo": "PolishchukViacheslav/dev-digest-ai-marketplace"
-      }
+      },
+      "autoUpdate": true
     }
   }
 }
